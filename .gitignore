@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime files
+*.log
+downloads/*
+!downloads/.gitkeep
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Local tooling indexes
+.codegraph/
